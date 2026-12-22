@@ -30,20 +30,13 @@ We build systems that learn patterns and collect data about network, operator, a
 * * *
 ## Recent Publications 
 
-M. Tran, B. Spang, P. Williams, E. Zawolkow, F. Ribeiro, T.-Y. Huang, R. Teixeira, **L. Izhikevich**. *Enabling Live Video Contribution Using LEO Satellites*. In ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT), December 2026.
+M. Tran, B. Spang, P. Williams, E. Zawolkow, F. Ribeiro, T.-Y. Huang, R. Teixeira, **L. Izhikevich**. [Enabling Live Video Contribution Using LEO Satellites](https://doi.org/10.1145/3856965). In ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT), December 2026.
 
 K. Izhikevich, B. Du, M. Tran, S. Rao, A. Ukani, R. Bellis, **L. Izhikevich**. [Rooting Out Incorrect RIPE Atlas Probe Geolocations](https://kizhikevich.github.io/assets/papers/ripe_paper.pdf). In ACM Internet Measurement Conference (IMC), October 2026.
 
 S. Theeranantachai, M. Tran,  **L. Izhikevich**, B. Zhang, L. Zhang. [How Area Geometry Shapes Link-State Routing Scalability in LEO Networks](/assets/papers/icnp26-leo.pdf). In IEEE International Conference on Network Protocols (ICNP), October 2026.
 
 B. Du, Y. Tian, **L. Izhikevich**. [Proximity Operations and Policy Gaps in the LEO Constellation Era](/assets/papers/leostalk.pdf). In The Research Conference on Communications, Information and Internet Policy (TPRC), September 2026.
-
-M. Tran, K. Huynh, D. Jain, D. Truong, S. Theeranantachai, B.Zhang, L. Zhang, **L. Izhikevich**. [Towards Global Outage Detection for LEO Networks](/assets/papers/OutageLEO.pdf). In ACM SIGCOMM LEO-NET, September 2025.
-
-H. Clark, J. Cody, E. Cubit, Z. Durumeric, M. Ellison, **L. Izhikevich**, A. Mirian. [Censys: A Map of Internet Hosts and Services](/assets/papers/censys-2025.pdf). In ACM SIGCOMM, September 2025.
-
-**L. Izhikevich**, R. Enghardt, T. Huang, R. Teixeira. [A Global Perspective on the Past, Present, and Future of Video Streaming over Starlink](/assets/papers/EyeOnTheSky.pdf). In ACM SIGMETRICS/IFIP Performance, June 2025.
-
 
 [More](/publications/)...
 

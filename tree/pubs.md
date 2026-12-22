@@ -7,7 +7,7 @@ permalink: /publications/
 ## Peer-Reviewed Publications 
 ##### <sup>*</sup> indicates co-first authorship
 
-M. Tran, B. Spang, P. Williams, E. Zawolkow, F. Ribeiro, T.-Y. Huang, R. Teixeira, **L. Izhikevich**. *Enabling Live Video Contribution Using LEO Satellites*. In ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT), December 2026.
+M. Tran, B. Spang, P. Williams, E. Zawolkow, F. Ribeiro, T.-Y. Huang, R. Teixeira, **L. Izhikevich**. [Enabling Live Video Contribution Using LEO Satellites](https://doi.org/10.1145/3856965). In ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT), December 2026.
 
 K. Izhikevich, B. Du, M. Tran, S. Rao, A. Ukani, R. Bellis, **L. Izhikevich**. [Rooting Out Incorrect RIPE Atlas Probe Geolocations](https://kizhikevich.github.io/assets/papers/ripe_paper.pdf). In ACM Internet Measurement Conference (IMC), October 2026.
 
