@@ -21,18 +21,18 @@ We build systems that learn patterns and collect data about network, operator, a
 * * *
 ## Teaching
 
-[ECE133A: Applied Numerical Computing](https://lizizhikevich.github.io/ECE133A/): Fall'26
-
 [ECE239AS: Networking and Security](https://lizizhikevich.github.io/ECE239AS-NetSec/): Spring'25, Spring'26, Winter'27
 
 [ECE132B: Computer Networking](https://bruinlearn.ucla.edu/courses/214363): Fall'25, Spring'27
 
+[ECE133A: Applied Numerical Computing](https://lizizhikevich.github.io/ECE133A/): Fall'26
+
 * * *
 ## Recent Publications 
 
-M. Tran, B. Spang, P. Williams, E. Zawolkow, F. Ribeiro, T.-Y. Huang, R. Teixeira, **L. Izhikevich**. [Enabling Live Video Contribution Using LEO Satellites](https://doi.org/10.1145/3856965). In ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT), December 2026.
+M. Tran, B. Spang, P. Williams, E. Zawolkow, F. Ribeiro, T.-Y. Huang, R. Teixeira, **L. Izhikevich**. [Enabling Live Video Contribution Using LEO Satellites](/assets/papers/leo-live-contribution.pdf). In ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT), December 2026.
 
-K. Izhikevich, B. Du, M. Tran, S. Rao, A. Ukani, R. Bellis, **L. Izhikevich**. [Rooting Out Incorrect RIPE Atlas Probe Geolocations](https://kizhikevich.github.io/assets/papers/ripe_paper.pdf). In ACM Internet Measurement Conference (IMC), October 2026.
+K. Izhikevich, B. Du, M. Tran, S. Rao, A. Ukani, R. Bellis, **L. Izhikevich**. [Rooting Out Incorrect RIPE Atlas Probe Geolocations](/assets/papers/ripe_paper.pdf). In ACM Internet Measurement Conference (IMC), October 2026.
 
 S. Theeranantachai, M. Tran,  **L. Izhikevich**, B. Zhang, L. Zhang. [How Area Geometry Shapes Link-State Routing Scalability in LEO Networks](/assets/papers/icnp26-leo.pdf). In IEEE International Conference on Network Protocols (ICNP), October 2026.
 
